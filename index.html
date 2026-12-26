@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Windows 远程指挥台 · Windows Command Center</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(160deg,#f3f6fb,#eaf0f8);color:#1b2a3d;padding:28px 18px 48px}
+.wrap{max-width:1080px;margin:auto}header{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+h1{font-size:29px}h1 span{color:#0f6cbd}.sub{color:#6b7d90;margin-top:6px;font-size:14px}
+.online{background:#e6f6ec;color:#1d7a43;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700}
+.card{background:#fff;border:1px solid #e1eaf4;border-radius:18px;padding:20px;box-shadow:0 8px 24px rgba(20,60,110,.06);margin-bottom:16px}
+.card h2{font-size:16px;margin-bottom:16px}
+.status{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:16px}@media(max-width:760px){.status{grid-template-columns:1fr 1fr}}
+.screen{border-radius:14px;background:linear-gradient(150deg,#7db3e8,#3a6fd8 60%,#274b9f);color:#fff;min-height:128px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:13px}
+.screen b{font-size:26px}.stat .num{font-size:30px;font-weight:700}.stat p{color:#7a8ba0;font-size:13px;margin:4px 0 10px}
+.track{height:8px;background:#e8eff7;border-radius:99px;overflow:hidden}.fill{height:100%;border-radius:99px;background:#0f6cbd}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.tile{border:1px solid #e1eaf4;border-radius:14px;padding:18px 14px;text-align:center;background:#fbfdff;cursor:pointer;transition:.15s}
+.tile:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(20,60,110,.10)}.tile b{display:block;font-size:24px;margin-bottom:8px}.tile span{font-size:13px;color:#44586e}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:760px){.two{grid-template-columns:1fr}}
+.row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #eef3f8;font-size:14px}.row:last-child{border:0}
+.tag{font-size:12px;background:#fff4e0;color:#b97909;border-radius:999px;padding:3px 10px;font-weight:600}
+.rule{background:#fffaf0;border:1px solid #f0dfba;color:#7a5b12;border-radius:14px;padding:14px 18px;font-size:13.5px;line-height:1.8;margin-bottom:16px}
+footer{text-align:center;color:#93a5b8;font-size:12px;margin-top:10px}
+</style></head><body><div class="wrap">
+<header><div><h1>Windows <span>远程指挥台</span></h1><p class="sub">状态 · Office/WPS · 课程派活 · 记录 · 电脑操作（演示数据）</p></div><div class="online">● 电脑在线</div></header>
+<div class="card"><h2>🖥 电脑状态</h2><div class="status">
+<div class="screen"><b>🪟</b>桌面实况截图（占位）<span>操作全程在桌面可见</span></div>
+<div class="stat"><div class="num">131 GB</div><p>C 盘可用 / 251 GB</p><div class="track"><div class="fill" style="width:48%"></div></div></div>
+<div class="stat"><div class="num">52 GB</div><p>D 盘可用 / 200 GB</p><div class="track"><div class="fill" style="width:74%;background:#f0a020"></div></div></div>
+<div class="stat"><div class="num">3.7 GB</div><p>内存可用 / 15.7 GB</p><div class="track"><div class="fill" style="width:76%;background:#27ae60"></div></div></div>
+</div></div>
+<div class="two">
+<div class="card"><h2>📘 Office 套装</h2><div class="tiles">
+<div class="tile"><b>📝</b><span>Word 文档</span></div><div class="tile"><b>📊</b><span>Excel 表格</span></div><div class="tile"><b>📽</b><span>PowerPoint</span></div>
+</div></div>
+<div class="card"><h2>📕 WPS 套装</h2><div class="tiles">
+<div class="tile"><b>📄</b><span>WPS 文字</span></div><div class="tile"><b>🧮</b><span>WPS 表格</span></div><div class="tile"><b>🖼</b><span>WPS 演示</span></div>
+</div></div>
+</div>
+<div class="card"><h2>🎓 课程派活</h2><div class="tiles">
+<div class="tile"><b>☕</b><span>Java 程序设计</span></div><div class="tile"><b>🧩</b><span>软件工程</span></div>
+<div class="tile"><b>🗄</b><span>SQL / 数据库</span></div><div class="tile"><b>🌐</b><span>网页设计 HTML·CSS·JS</span></div>
+<div class="tile"><b>🎯</b><span>专转本复习</span></div>
+</div></div>
+<div class="rule">删除规则：垃圾文件（临时 / 缓存 / 回收站）直接清；重要或拿不准的文件先列入「待确认删除」，主人点同意才删。</div>
+<div class="two">
+<div class="card"><h2>🗂 记录 · 待确认删除</h2>
+<div class="row"><span>旧安装包 backup.zip · 480 MB</span><span class="tag">待确认</span></div>
+<div class="row"><span>重复视频素材 · 1.2 GB</span><span class="tag">待确认</span></div>
+<div class="row"><span>桌面成品：课程报告.docx</span><span>已生成</span></div>
+</div>
+<div class="card"><h2>🛠 电脑操作</h2><div class="tiles">
+<div class="tile"><b>🧹</b><span>清理垃圾</span></div><div class="tile"><b>📸</b><span>截桌面</span></div>
+<div class="tile"><b>🔄</b><span>刷新状态</span></div><div class="tile"><b>🧠</b><span>清内存</span></div>
+</div></div>
+</div>
+<footer>Windows Command Center · Open-source demo with fictional data · MIT © Liu Ben</footer>
+</div></body></html>
